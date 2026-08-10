@@ -1,0 +1,27 @@
+# Original MovieLens source files: do not commit raw .dat files
+*.dat
+ml-1m/
+ml-1m.zip
+
+# Python artifacts / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local environment
+.env
+.env.*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Neo4j directories, if bind-mounted later
+neo4j_data/
+neo4j_logs/
+data/
+logs/
+plugins/
